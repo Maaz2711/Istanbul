@@ -1,0 +1,71 @@
+html {
+   font-family:monospace;
+   font-size: 19px;
+}
+
+ul {
+   margin: 0;
+   padding: 0;
+   overflow: hidden;
+   background-color: rgba(255, 57, 57, 0.43);
+}
+
+li {
+  float: left;
+}
+
+li a {
+   font-size: 22px;
+   display: block;
+   color: white;
+   text-align: center;
+   padding: 12px 14px;
+   text-decoration: none;
+}
+
+li a:hover {
+   background-color: #db5656;
+   color: #fbfbfb;
+}
+
+#culture {
+   text-align-last: center;
+   color: red;
+   position: relative;
+/*Used to give animation a name*/
+   animation-name: culture;
+   animation-duration: 5s;
+}
+
+/* Name here so it affects the subject*/
+@keyframes culture {
+   0% {transform: rotate(0deg); color: blue;}
+   100% {transform: rotate(360deg); color: red;}
+}
+
+button {
+   font-size: 21px;
+   width: 230px;
+   margin-left: 485px;
+   margin-right: 485px;
+   font-family: serif;
+}
+
+#button1 {
+   font-size: 21px;
+   text-align: center;
+}
+
+table {
+/*Collapse means the two line will fall into each other creating one line*/
+   border-collapse:collapse;
+   width: 100%;
+   border-radius: 24px;
+}
+
+td {
+   border: 1px solid #4f2400;
+   text-align: center;
+   padding: 8px;
+   font-size: 19px; 
+}

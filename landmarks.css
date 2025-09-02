@@ -1,0 +1,99 @@
+html {
+    font-family:monospace;
+    font-size: 19px;
+}
+
+ul {
+   margin: 0;
+   padding: 0;
+   overflow: hidden;
+   background-color: rgba(255, 57, 57, 0.43);
+}
+
+li {
+  float: left;
+}
+
+li a {
+   font-size: 22px;
+   display: block;
+   color: white;
+   text-align: center;
+   padding: 12px 14px;
+/*Makes it so the text has no other features such as an underline*/
+   text-decoration: none;
+}
+
+li a:hover {
+   background-color: #db5656;
+   color: #fbfbfb;
+}
+
+#head {
+    text-align-last: center;
+    color: red;
+    position: relative;
+    animation-name: head;
+    animation-duration: 5s;
+}
+
+@keyframes head {
+    0% {opacity: 0; font-size: 16px;}
+    25% {opacity: 0.25; font-size: 12px;}
+    50% {opacity: 0.5; font-size: 16.5px;}
+    75% { opacity: 0.75; font-size: 13px;}
+    100% {opacity: 1; font-size: 19px;}
+}
+
+.landmarks {
+   margin: 8.42px;
+   float: left;
+   width: 282px;
+   border: 1px solid #d0d0d0;
+}
+
+.landmarks img {
+   width: 100%;
+   height: 185px;
+}
+
+.info {
+   font-size: 17px;
+   padding: 15px;
+   text-align: center;
+}
+
+.landmarks2 {
+   margin-right: 8.42px;
+   margin-left: 8.42px;
+   margin-bottom: 10px;
+   margin-top: 20px;
+   float: left;
+   width: 282px;
+   border: 1px solid #d0d0d0;
+}
+
+.landmarks2 img {
+   width: 100%;
+   height: 185px;
+}
+
+.info2 {
+   font-size: 17px;
+   padding: 15px;
+   text-align: center;
+}
+
+#link  {
+    color: white;
+    float: left;
+    text-align: center;
+    background-color: #4ea2b9;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+#link a:hover {
+  color: #4301e4;
+}

@@ -1,0 +1,84 @@
+html {
+   font-family:monospace;
+   font-size: 19px;
+   background-image: url(istanbul-bluelake.jpg);
+   background-repeat: no-repeat;
+/*Makes it so it covers the page*/
+   background-size: cover;
+}
+
+ul {
+   margin: 0;
+   padding: 0;
+/*Stops it from being next to something, basically the overflow is clipped*/
+   overflow: hidden;
+/*Using rgba to unlock the ability for transparency*/
+   background-color: rgba(255, 57, 57, 0.43);
+}
+
+li {
+  float: left;
+}
+
+li a {
+   font-size: 22px;
+/*So it basically has its own width*/
+   display: block;
+   color: white;
+   text-align: center;
+   padding: 12px 14px;
+   text-decoration: none;
+}
+
+li a:hover {
+   background-color: #db5656;
+   color: #fbfbfb;
+}
+
+#start {
+   color: #ff0000;  
+    font-family: "lucida calligraphy";
+    font-size: 19.5px;
+    animation-name: start;
+    animation-duration: 5s;
+}
+
+@keyframes start {
+/*0% means at that time so 33% would be 33% of animation duration*/
+   0% {color: red;}
+  33% {color: #0000ff;}  
+  66% {color: #0ce70c;}
+  100% { color: red;}
+}
+
+address {
+    padding-bottom: 15px;
+    font-size: 23px;
+}
+
+.box {
+    border: 20px solid;
+    width: 510px;
+/* Add any image I want as a border */
+    border-image: url(big%20border.webp) 450 round;
+    border-radius: 40px;
+    padding-left: 25px;
+    float: left;
+    margin: 11px;
+    font-size: 19.5px;
+/*Adds a white outline around the text*/
+    -webkit-text-stroke: 0.1px #fff;
+}
+
+#youtube {
+    margin-left: 375px;
+    margin-right: 375px;
+    width: 50%;
+    padding-bottom: 4px;
+    display: block;
+    border: none;
+}
+
+iframe {
+    border: none;
+}

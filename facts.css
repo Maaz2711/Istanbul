@@ -1,0 +1,60 @@
+html {
+    font-family:monospace;
+    font-size: 19px;
+}
+
+ul {
+   margin: 0;
+   padding: 0;
+   overflow: hidden;
+   background-color: rgba(255, 57, 57, 0.43);
+}
+
+li {
+   float: left;
+}
+
+li a {
+   font-size: 22px;
+   display: block;
+   color: white;
+   text-align: center;
+   padding: 12px 14px;
+   text-decoration: none;
+}
+
+li a:hover {
+   background-color: #db5656;
+   color: #fbfbfb;
+}
+
+#start {
+    text-align-last: center;
+    color: red;
+    animation-name: start;
+    animation-duration: 6.5s;
+/*Makes it able to be moved from its normal position*/
+    position: relative;
+}
+
+@keyframes start {
+   0%   {right: 0; color: black;}
+   33%  {right: -100px; color: #c02121}
+   66%  {right: 100px; color: #ef0505}
+   100% {right: 0; color: #ff0000;}
+}
+
+#link  {
+    color: white;
+    float: left;
+    text-align: center;
+    background-color: #4ea2b9;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+/*When hovering over the object it will do the command*/
+#link a:hover {
+  color: #4301e4;
+}

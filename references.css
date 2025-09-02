@@ -1,0 +1,50 @@
+html {
+   font-family:monospace;
+   font-size: 19px;
+   background-color: #ffffff;
+}
+
+#nav ul {
+   margin: 0;
+   padding: 0;
+   overflow: hidden;
+   background-color: rgba(255, 57, 57, 0.43);
+}
+
+#nav li {
+  float: left;
+}
+
+#nav li a {
+   font-size: 22px;
+   display: block;
+   color: white;
+   text-align: center;
+   padding: 12px 14px;
+   text-decoration: none;
+}
+
+#nav li a:hover {
+   background-color: #db5656;
+   color: #fbfbfb;
+}
+
+#reference {
+    text-align-last: center;
+}
+
+#reference ul {
+   border: 15px solid #000000; 
+   height: 340px;
+/*45% is how much percent of the page the object will be */
+   width: 45%;
+   margin-left: auto;
+   margin-right: auto;
+   border-image: url(pattern.jpg) 300 round;
+}
+
+#reference li {
+   color: #600aa1;
+   font-size: 17.5px;
+   margin-top: 16px;
+}
